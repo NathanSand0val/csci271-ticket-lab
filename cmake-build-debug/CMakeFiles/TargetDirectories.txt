@@ -1,0 +1,3 @@
+C:/Users/Nathan Sandoval/Desktop/csci271/FirstStruct-main/cmake-build-debug/CMakeFiles/FirstStruct.dir
+C:/Users/Nathan Sandoval/Desktop/csci271/FirstStruct-main/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Nathan Sandoval/Desktop/csci271/FirstStruct-main/cmake-build-debug/CMakeFiles/rebuild_cache.dir
